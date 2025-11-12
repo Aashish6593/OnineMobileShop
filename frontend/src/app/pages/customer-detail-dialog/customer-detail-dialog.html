@@ -1,0 +1,67 @@
+<div class="row mx-3 py-3">
+  <h5>Customer Forms</h5>
+  <form (ngSubmit)="onSubmit()">
+    <div class="row py-3">
+      <div class="col">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="First Name"
+          [(ngModel)]="CustomerDetails.FirstName"
+          name="FirstName"
+        />
+      </div>
+      <div class="col">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Last Name"
+          [(ngModel)]="CustomerDetails.LastName"
+          name="LastName"
+        />
+      </div>
+    </div>
+    <div class="row py-3">
+      <div class="col">
+        <input
+          type="email"
+          class="form-control"
+          placeholder="Email"
+          [(ngModel)]="CustomerDetails.Email"
+          name="Email"
+        />
+      </div>
+      <div class="col">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Phone"
+          [(ngModel)]="CustomerDetails.Mobile"
+          name="Mobile"
+        />
+      </div>
+    </div>
+    <div class="row py-3">
+      <div class="col">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Customer Id"
+         [disabled]="isUpdate"
+          [(ngModel)]="CustomerDetails.CustomerId"
+          name="CustomerId"
+        />
+      </div>
+      <div class="col">
+        <input
+          type="date"
+          class="form-control"
+          placeholder="Registration Date"
+          [(ngModel)]="CustomerDetails.RegistrationDate"
+          name="RegistrationDate"
+        />
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+</div>

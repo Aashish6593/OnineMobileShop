@@ -1,0 +1,34 @@
+<div class="container">
+  <div class="row pt-3">
+    <button type="button" class="btn btn-primary btn-sm" (click)="openModal()">Add New Customer</button>
+  </div>
+</div>
+<hr>
+<div class="container mt-3">
+    <h3>Customer Details</h3>
+  <table class="table table-bordered table-striped">
+    <thead class="thead-dark">
+      <tr>
+        <th scope="col">Customer ID</th>
+        <th scope="col">Customer Name</th>
+        <th scope="col">Customer Email</th>
+        <th scope="col">Customer Phone</th>
+        <th scope="col">Registration Date</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let customer of CustomerDetails">
+        <td>{{ customer.CustomerId}}</td>
+        <td>{{ customer.FirstName }} {{ customer.LastName }}</td>
+        <td>{{ customer.Email }}</td>
+        <td>{{ customer.Mobile }}</td>
+        <td>{{ customer.RegistrationDate | date }}</td>
+        <td>
+          <button type="button" class="btn btn-warning btn-sm mr-2" (click)="onEdit(customer)">Edit</button>&nbsp;
+          <button type="button" class="btn btn-danger btn-sm" (click)="OnDelete(customer.CustomerId)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

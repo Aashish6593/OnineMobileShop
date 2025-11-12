@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\models\\customerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:models\\customerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\models\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:models\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\models\\inventorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:models\\inventorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|c:\\users\\dell\\onedrive\\desktop\\mobileshop\\backend\\techapi\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088955C3-8A3C-4F35-8D8A-5EF9C5D87CEC}|TechApi.csproj|solutionrelative:models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\CustomerDto.cs",
+              "RelativeToolTip": "Models\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:40:00.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\CustomerRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerRequestDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\CustomerRequestDto.cs",
+              "RelativeToolTip": "Models\\CustomerRequestDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T06:53:13.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\InventoryDto.cs",
+              "RelativeDocumentMoniker": "Models\\InventoryDto.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\InventoryDto.cs",
+              "RelativeToolTip": "Models\\InventoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:02:54.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\Inventory.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Models\\Inventory.cs",
+              "RelativeToolTip": "Models\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:11:33.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:43:35.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAADwv2AAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T06:46:18.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\MobileShop\\backend\\TechApi\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T05:06:07.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
